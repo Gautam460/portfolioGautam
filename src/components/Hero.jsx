@@ -5,18 +5,28 @@ const Hero = () => {
   return (
     <section className="hero" id="home">
       <div className="container hero-content">
-        
+
         <div className="hero-text">
           <span className="hero-subtitle">SENIOR SOFTWARE ENGINEER</span>
           <h1 className="hero-title">Gautam Singh</h1>
           <h2 className="hero-roles">
-            Backend Developer &bull; React.js Developer &bull; Database Architect
+            Senior Full Stack Developer &bull; System Architect &bull; Problem Solver
           </h2>
-          
+
           <p className="hero-desc">
-            7+ Years of Experience Building Scalable Web Applications and Microservices. I specialize in PHP (Laravel, CodeIgniter), React.js, Database Optimization, CI/CD, and delivering robust solutions in Agile environments.
+            7+ years of experience engineering high-performance, scalable web applications. I specialize in end-to-end development using modern full-stack technologies including Laravel, Node.js, React, and Next.js. Passionate about crafting robust APIs, optimizing database architectures, and delivering seamless digital experiences.
           </p>
-          
+
+          <div className="hero-skills">
+            <span className="skill-tag">PHP</span>
+            <span className="skill-tag">Laravel</span>
+            <span className="skill-tag">Next JS</span>
+            <span className="skill-tag">Node JS</span>
+            <span className="skill-tag">React</span>
+            <span className="skill-tag">Express JS</span>
+            <span className="skill-tag">MySQL</span>
+          </div>
+
           <div className="hero-actions">
             <a href="#projects" className="btn btn-primary">
               <i className="fas fa-rocket"></i> View Projects
@@ -28,7 +38,7 @@ const Hero = () => {
               <i className="fab fa-linkedin"></i> LinkedIn
             </a>
           </div>
-          
+
           <div className="hero-stats">
             <div className="stat-item">
               <h3>7+</h3>
@@ -42,20 +52,18 @@ const Hero = () => {
               <h3>50+</h3>
               <p>CLIENTS SERVED</p>
             </div>
-            <div className="stat-item platforms">
-              <h3>PHP | React</h3>
-              <p>PLATFORMS</p>
+          </div>
+        </div>
+
+        <div className="hero-image-wrapper">
+          <div className="profile-frame">
+            <div className="profile-glow"></div>
+            <div className="profile-img-container">
+              <img src="/gautam_latest.jpeg" alt="Gautam Singh" className="profile-img" />
             </div>
           </div>
         </div>
-        
-        <div className="hero-image-wrapper">
-          {/* We use a placeholder image masked with a blob shape */}
-          <div className="blob-mask">
-            <img src="/gautam_latest.jpeg" alt="Gautam Singh" style={{ objectPosition: 'center 20%' }} />
-          </div>
-        </div>
-        
+
       </div>
     </section>
   );
